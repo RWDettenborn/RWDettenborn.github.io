@@ -7,7 +7,7 @@ body {
 .container {
     max-width: 800px;
     margin: auto;
-    background-color: rgb(160, 190, 247);
+    background-color: rgb(150, 180, 235);
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 0 10px rgb(0, 0, 0, 0.36);
@@ -29,7 +29,7 @@ body {
     margin: 0
 }
 .header p {
-    color: #a0522d;
+    color: #2a27cf;
 }
 
 .section {
